@@ -1,0 +1,353 @@
+{
+ "id": "w330",
+ "repo": "hakurakutenchijohen",
+ "repository": "https://github.com/boku-kai/hakurakutenchijohen",
+ "title": "白楽天池上篇",
+ "writer": "巖谷一六",
+ "script": "行書",
+ "era": "明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1185361",
+   "title": "巌谷一六先生行書白楽天池上篇",
+   "year": 1922,
+   "source": "https://dl.ndl.go.jp/pid/1185361",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1185361/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1185361/images/007.jpg",
+     "thumb": "ndl/1185361/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000007",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      170,
+      511,
+      2397,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/008.jpg",
+     "thumb": "ndl/1185361/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000008",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      295,
+      511,
+      2511,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/009.jpg",
+     "thumb": "ndl/1185361/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000009",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      159,
+      511,
+      2408,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/010.jpg",
+     "thumb": "ndl/1185361/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000010",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      409,
+      511,
+      2397,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/011.jpg",
+     "thumb": "ndl/1185361/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000011",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      204,
+      511,
+      2420,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/012.jpg",
+     "thumb": "ndl/1185361/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000012",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      216,
+      511,
+      2624,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/013.jpg",
+     "thumb": "ndl/1185361/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000013",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      193,
+      511,
+      2374,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/014.jpg",
+     "thumb": "ndl/1185361/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000014",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      295,
+      511,
+      2511,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/015.jpg",
+     "thumb": "ndl/1185361/thumbs/015.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000015",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      227,
+      511,
+      2397,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/016.jpg",
+     "thumb": "ndl/1185361/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000016",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      364,
+      511,
+      2476,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/017.jpg",
+     "thumb": "ndl/1185361/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000017",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      136,
+      511,
+      2476,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/018.jpg",
+     "thumb": "ndl/1185361/thumbs/018.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000018",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      318,
+      511,
+      2431,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/019.jpg",
+     "thumb": "ndl/1185361/thumbs/019.jpg",
+     "frame": 19,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000019",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      182,
+      511,
+      2386,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/020.jpg",
+     "thumb": "ndl/1185361/thumbs/020.jpg",
+     "frame": 20,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000020",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      386,
+      511,
+      2397,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/021.jpg",
+     "thumb": "ndl/1185361/thumbs/021.jpg",
+     "frame": 21,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000021",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      159,
+      511,
+      2408,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/022.jpg",
+     "thumb": "ndl/1185361/thumbs/022.jpg",
+     "frame": 22,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000022",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      295,
+      511,
+      2454,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/023.jpg",
+     "thumb": "ndl/1185361/thumbs/023.jpg",
+     "frame": 23,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000023",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      170,
+      511,
+      2397,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/024.jpg",
+     "thumb": "ndl/1185361/thumbs/024.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000024",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      329,
+      511,
+      2397,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/025.jpg",
+     "thumb": "ndl/1185361/thumbs/025.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000025",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      182,
+      511,
+      2408,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/026.jpg",
+     "thumb": "ndl/1185361/thumbs/026.jpg",
+     "frame": 26,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000026",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      318,
+      511,
+      2431,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/027.jpg",
+     "thumb": "ndl/1185361/thumbs/027.jpg",
+     "frame": 27,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000027",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      193,
+      511,
+      2374,
+      4260
+     ]
+    },
+    {
+     "file": "ndl/1185361/images/028.jpg",
+     "thumb": "ndl/1185361/thumbs/028.jpg",
+     "frame": 28,
+     "original": "https://dl.ndl.go.jp/api/iiif/1185361/R0000028",
+     "width": 3146,
+     "height": 5225,
+     "rect": [
+      307,
+      511,
+      2476,
+      4260
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 80,
+  "books": [
+   {
+    "book": "白楽天池上篇 (1922 年の複製)",
+    "year": "1922",
+    "source": "https://dl.ndl.go.jp/pid/1185361",
+    "holder": "国立国会図書館",
+    "count": 80,
+    "scripts": {
+     "行書": 80
+    }
+   }
+  ]
+ }
+}
